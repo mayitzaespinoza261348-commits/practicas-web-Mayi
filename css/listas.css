@@ -1,0 +1,47 @@
+/*DOCUMENTO CSS*/
+
+* {margin: 0;
+    padding: 0; }
+
+body {background-color: rgb(164, 197, 246);}
+
+h1, h4 {text-transform: uppercase;
+        background-color: rgb(70, 117, 234);
+        text-align: center; }
+
+h1 {padding: 32px 0px;}
+
+ol, ul {margin-left: 50px;} 
+
+h2, h3 {padding: 10px 0px;
+        background-color:transparent;
+        margin: 0px 0px;}
+
+.listas {background-color: whitesmoke;
+        width: 85%;
+        margin: 0px auto;
+        padding: 15px;}
+
+.espaciadotop {margin-top: 25px;}
+.espaciadobottom {margin-bottom: 25px;}
+
+h4 {padding: 10px 15px;
+    width: 100%;
+    margin: 0px auto 16px auto;
+    box-sizing: border-box;}
+
+.listas img {margin-right: 16px;
+             margin-bottom: 16px;
+             margin-top: 16px;
+             float: left;}
+
+section img.dog {margin-top: 0px;}
+
+section img.montain {float: right; 
+                        margin-left: 16px;
+                        margin-right: 0px;}
+
+.pie {  background-color: rgb(70, 117, 234);
+        text-align: center;
+        padding: 16px 0px;
+        margin-top: 25px;}

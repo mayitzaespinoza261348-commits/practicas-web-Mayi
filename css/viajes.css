@@ -1,0 +1,33 @@
+/*DOCUMENTO CSS*/
+
+* {margin: 0;
+    padding: 0; }
+
+body {background-color: rgb(198, 234, 248);}
+
+h1, h2 {text-transform: uppercase;
+    background-color: rgb(70, 117, 234);
+    text-align: center; }
+
+h1 {padding: 32px 0px;}
+
+ul {margin-left: 50px;} 
+
+.opciones {background-color: whitesmoke;
+             width: 85%;
+             margin: 0px auto;
+             padding: 15px;}
+
+.opciones.top {margin-top: 25px;}
+.opciones.bottom {margin-bottom: 25px;}
+
+.opciones img {margin-right: 16px;
+             margin-bottom: 16px;
+             margin-top: 16px;
+             float: left;
+             width: 50%;}
+
+.pie {  background-color: rgb(70, 117, 234);
+        text-align: center;
+        padding: 16px 0px;
+        margin-top: 25px;}
